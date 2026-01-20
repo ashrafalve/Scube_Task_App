@@ -1,4 +1,4 @@
-# SCube Dashboard App
+# Scube Dashboard App
 
 A comprehensive solar power monitoring dashboard built with Flutter that provides real-time insights into power generation, consumption, and system performance metrics.
 
